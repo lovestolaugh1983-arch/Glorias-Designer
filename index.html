@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#f4b8c8">
+    <title>Gloria's Designer</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app" aria-label="Gloria's Designer mobile game">
+      <section class="stage" id="stage" aria-label="Room design area">
+        <img class="room-bg" src="assets/background.png" alt="">
+        <div class="placed-layer" id="placedLayer"></div>
+      </section>
+
+      <section class="welcome active" id="welcome" aria-label="Opening screen">
+        <img src="assets/opening_screen.png" alt="Gloria's Designer">
+        <button class="primary-action" id="startButton">Start</button>
+      </section>
+
+      <section class="finish-screen" id="finishScreen" aria-label="Completed room">
+        <img src="assets/completion_screen.png" alt="Room complete">
+        <button class="primary-action" id="playAgainButton">Play Again</button>
+      </section>
+
+      <div class="topbar">
+        <img src="assets/decor_header.png" alt="Decor">
+        <div class="top-actions">
+          <button class="icon-button" id="undoButton" type="button" aria-label="Undo last item" title="Undo">↶</button>
+          <button class="icon-button" id="clearButton" type="button" aria-label="Clear room" title="Clear">×</button>
+        </div>
+      </div>
+
+      <p class="status" id="status" role="status">Choose furniture</p>
+
+      <nav class="tray" aria-label="Furniture choices">
+        <button class="tool" type="button" data-item="couch" aria-label="Couch">
+          <img src="assets/couch_icon.png" alt="">
+        </button>
+        <button class="tool" type="button" data-item="plant" aria-label="Plant">
+          <img src="assets/plant_icon.png" alt="">
+        </button>
+        <button class="tool" type="button" data-item="table" aria-label="Coffee table">
+          <img src="assets/table_icon.png" alt="">
+        </button>
+        <button class="tool" type="button" data-item="clock" aria-label="Clock">
+          <img src="assets/clock_icon.png" alt="">
+        </button>
+        <button class="tool" type="button" data-item="desk" aria-label="Desk">
+          <img src="assets/desk_icon.png" alt="">
+        </button>
+        <button class="tool" type="button" data-item="lamp" aria-label="Lamp">
+          <img src="assets/lamp_icon.png" alt="">
+        </button>
+        <button class="tool" type="button" data-item="shelf" aria-label="Bookshelf">
+          <img src="assets/shelf_icon.png" alt="">
+        </button>
+        <button class="tool finish" id="finishButton" type="button" aria-label="Finish room">
+          <img src="assets/finish_icon.png" alt="">
+        </button>
+      </nav>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
